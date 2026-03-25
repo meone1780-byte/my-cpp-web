@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Code Practice</title>
+<style>
+body {
+    background: #0f172a;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+h1 { color: #38bdf8; }
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+.box {
+    background: #1e293b;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+textarea {
+    width: 90%;
+    height: 150px;
+    background: black;
+    color: #22c55e;
+    font-family: monospace;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+    background: #22c55e;
+    border: none;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 10px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>💻 Web Luyện Code</h1>
+
+<div class="container">
+
+<div class="box">
+    <h2>Bài: Tổng 2 số</h2>
+    <p>Input: 2 3 → Output: 5</p>
+
+    <textarea id="code">// nhập kết quả ở đây</textarea><br>
+
+    <button onclick="run()">Chạy</button>
+
+    <div class="result" id="result"></div>
+</div>
+
+</div>
+
+<script>
+function run() {
+    let user = document.getElementById("code").value.trim();
+    let correct = "5";
+
+    if(user == correct) {
+        document.getElementById("result").innerHTML = "✅ Đúng!";
+        document.getElementById("result").style.color = "lime";
+    } else {
+        document.getElementById("result").innerHTML = "❌ Sai rồi!";
+        document.getElementById("result").style.color = "red";
+    }
+}
+</script>
+
+</body>
+</html>
